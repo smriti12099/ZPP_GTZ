@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Report For Formula Number",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "zpp_formula_no"
+  },
+  "ui5AppDetails": {
+    "appId": "zppformulation"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5734C622121A7D645D75293A9074E4E7D56E2EDA_TM",
+    "semanticObject": "zpp_formula_no_so",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5734C622121A7D645D75293A9074E4E7D56E2EDA_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "zpp_formula_no",
+        "subtitle": "Formula Number Report"
+      }
+    }
+  ]
+}

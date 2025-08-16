@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Formulation'
+define service ZSD_PP_FORMULATION {
+  expose ZDD_FORMULATION;
+}
